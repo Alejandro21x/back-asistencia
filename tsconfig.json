@@ -1,8 +1,9 @@
+// tsconfig.json (Versión Corregida para NestJS/TypeORM)
 {
   "compilerOptions": {
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
-    "resolvePackageJsonExports": true,
+    "module": "commonjs", // Usar CommonJS (configuración estándar de NestJS)
+    "moduleResolution": "node", // Usar resolución de módulos de Node
+    // "resolvePackageJsonExports": true, <-- Ya no es necesaria
     "esModuleInterop": true,
     "isolatedModules": true,
     "declaration": true,
